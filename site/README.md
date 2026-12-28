@@ -4,7 +4,7 @@ Marketing / presentation site for `swarm-lib`.
 
 ## Stack
 
-- Astro 4
+- Astro 7 (needs Node 22.23.4 or newer)
 - Tailwind 3
 - Dark theme matching the design-doc HTML
 

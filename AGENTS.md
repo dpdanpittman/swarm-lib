@@ -17,7 +17,7 @@ swarm-lib is a small Python library and CLI that uses the filesystem as the orch
 - `tests/`: pytest suite, including multi-worker contention tests.
 - `examples/`: shell examples (`seven-step-chain`, `hmd-triage`), each with its own README.
 - `DESIGN.md` / `DESIGN.html`: the design document. Keep the two in step if you change one.
-- `site/`: the Astro 4 + Tailwind documentation site, plus a Kubernetes manifest in `site/k8s/`.
+- `site/`: the Astro 7 + Tailwind documentation site, plus a Kubernetes manifest in `site/k8s/`.
 - `.github/workflows/deploy-site.yml.disabled`: a disabled GitHub Pages workflow. It does not run.
 
 ## Commands
